@@ -1,5 +1,5 @@
 ﻿# GitHub Demo
-
+# Second Collaborator edit
 A tiny demo repository for a static web page used in class exercises.
 
 ## Contents
